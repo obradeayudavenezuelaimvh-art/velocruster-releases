@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "2.6.1",
+  "versionCode": 12,
+  "versionName": "2.6.2",
   "apkUrl": "https://raw.githubusercontent.com/obradeayudavenezuelaimvh-art/velocruster-releases/main/VeloCruster-latest.apk",
-  "notes": "Mapa GPS 3D migrado a OpenFreeMap Dark vectorial (100% gratis, sin API key), barra superior del GPS autoajustada sin solaparse en pantallas pequeñas, y versión dinámica en Ajustes."
+  "notes": "Uniformidad completa de botones y textos centrados en 1 línea en todas las vistas (barra superior, navegación inferior, Audio/Bluetooth, GPS, Sensores, Fallas y Ajustes) sin solapamientos."
 }
