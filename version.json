@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "2.5.0",
+  "versionCode": 10,
+  "versionName": "2.6.0",
   "apkUrl": "https://raw.githubusercontent.com/obradeayudavenezuelaimvh-art/velocruster-releases/main/VeloCruster-latest.apk",
-  "notes": "Pantalla dividida sin scroll (hasta 6 sensores), Modo Pantalla Limpia, interruptor A/C, síntomas en diagnósticos IA y actualizaciones automáticas por Wi-Fi."
+  "notes": "Corazón de salud del motor en vivo junto al candado, módulo opcional de Audio Bluetooth (despierta BT y vuelve solo) + Radio Web VE con Audio Ducking, y módulo opcional de GPS 3D offline con Radar Vial (huecos, policías acostados y alcabalas) en 2 modos."
 }
