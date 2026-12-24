@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "3.0.0",
+  "versionCode": 17,
+  "versionName": "3.1.0",
   "apkUrl": "https://raw.githubusercontent.com/obradeayudavenezuelaimvh-art/velocruster-releases/main/VeloCruster-latest.apk",
-  "notes": "Navegación GPS a Destino gratis (búsqueda Photon + ruta OSRM con línea neón y guía por voz en español), reloj digital compacto en la barra superior, desplegable de Calibración Manual (Voltaje OBD vs multímetro + Tanque 45L) y punto GPS circular limpio."
+  "notes": "Navegación reordenada (Diario vs Técnico), Widget animado de Tanque de Gasolina con líquido en movimiento en el Tablero, 3ra sección Videos en Media (Local/USB + Descarga Offline .mp4 + Fusión 35/65 y Pantalla Completa), auto-seguimiento GPS corregido y calibración de voltaje hasta ±2.0V."
 }
