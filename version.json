@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "2.6.2",
+  "versionCode": 13,
+  "versionName": "2.7.0",
   "apkUrl": "https://raw.githubusercontent.com/obradeayudavenezuelaimvh-art/velocruster-releases/main/VeloCruster-latest.apk",
-  "notes": "Uniformidad completa de botones y textos centrados en 1 línea en todas las vistas (barra superior, navegación inferior, Audio/Bluetooth, GPS, Sensores, Fallas y Ajustes) sin solapamientos."
+  "notes": "Mapa GPS Esri instantáneo (Oscuro/Calles + Zoom +/- y Centrar), BT música detectado por actividad exacta + Auto-BT al abrir, Mecánico IA Forense (MAP/compresión, fuga vacío vs bomba, térmico y tendencias) y envío directo de reportes de viaje a tu Telegram."
 }
