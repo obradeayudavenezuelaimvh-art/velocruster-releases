@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "2.9.0",
+  "versionCode": 16,
+  "versionName": "3.0.0",
   "apkUrl": "https://raw.githubusercontent.com/obradeayudavenezuelaimvh-art/velocruster-releases/main/VeloCruster-latest.apk",
-  "notes": "Modo Noche Atenuado real (brillo mínimo 1% + filtro oscuro para carretera), Auto-Viaje inteligente con recuperación ante apagado brusco del radio y envío automático a Telegram, mapa OSMDroid encuadrado al girar con flecha direccional y botones uniformes."
+  "notes": "Navegación GPS a Destino gratis (búsqueda Photon + ruta OSRM con línea neón y guía por voz en español), reloj digital compacto en la barra superior, desplegable de Calibración Manual (Voltaje OBD vs multímetro + Tanque 45L) y punto GPS circular limpio."
 }
