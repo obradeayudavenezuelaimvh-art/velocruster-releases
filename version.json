@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "2.8.0",
+  "versionCode": 15,
+  "versionName": "2.9.0",
   "apkUrl": "https://raw.githubusercontent.com/obradeayudavenezuelaimvh-art/velocruster-releases/main/VeloCruster-latest.apk",
-  "notes": "Mapa GPS migrado a OSMDroid Canvas (100% compatible con Android Car, APK ultra-liviano), Tablero horizontal sin scroll (2 relojes arriba + 2 tarjetas debajo + 2x2 derecha), Tanque Virtual de Gasolina (45L) con alerta por voz y botón limpio de actualización sin URL editable."
+  "notes": "Modo Noche Atenuado real (brillo mínimo 1% + filtro oscuro para carretera), Auto-Viaje inteligente con recuperación ante apagado brusco del radio y envío automático a Telegram, mapa OSMDroid encuadrado al girar con flecha direccional y botones uniformes."
 }
