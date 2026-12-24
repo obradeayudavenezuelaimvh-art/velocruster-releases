@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "3.1.0",
+  "versionCode": 18,
+  "versionName": "3.2.0",
   "apkUrl": "https://raw.githubusercontent.com/obradeayudavenezuelaimvh-art/velocruster-releases/main/VeloCruster-latest.apk",
-  "notes": "Navegación reordenada (Diario vs Técnico), Widget animado de Tanque de Gasolina con líquido en movimiento en el Tablero, 3ra sección Videos en Media (Local/USB + Descarga Offline .mp4 + Fusión 35/65 y Pantalla Completa), auto-seguimiento GPS corregido y calibración de voltaje hasta ±2.0V."
+  "notes": "Bug de calibración de voltaje corregido (ya no acumula +0.8V), 6 cuadros derechos autoajustables sin scroll, Video 30/70 a altura completa con Carga+Gasolina, Ajustes 100% desplegables compactos, buscador GPS por Voz (🎤) + autocompletado en vivo y escaneo DTC Ford extendido (0101 + Modo 18 para P1000)."
 }
