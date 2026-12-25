@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "3.3.0",
+  "versionCode": 20,
+  "versionName": "3.4.0",
   "apkUrl": "https://raw.githubusercontent.com/obradeayudavenezuelaimvh-art/velocruster-releases/main/VeloCruster-latest.apk",
-  "notes": "Monitor Virtual del vehículo en tiempo real en la pestaña Salud (5 zonas interactivas con alertas en vivo), Watchdog de reconexión automática OBD-II si se pausa la señal al cambiar audio BT/Radio/Video, GPS recuerda tu última ubicación real + indicador de satélites, y sección Videos más limpia."
+  "notes": "Suavizado visual en dos capas para Batería, Carga y MAP (sin alterar datos crudos del Mecánico IA), Bitácora de Mantenimiento Sincronizado en 4 paquetes adaptados a cada vehículo del selector (cadena vs correa de tiempo) y Caja Negra Forense de 60s con envío automático/manual a Telegram."
 }
