@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "3.2.0",
+  "versionCode": 19,
+  "versionName": "3.3.0",
   "apkUrl": "https://raw.githubusercontent.com/obradeayudavenezuelaimvh-art/velocruster-releases/main/VeloCruster-latest.apk",
-  "notes": "Bug de calibración de voltaje corregido (ya no acumula +0.8V), 6 cuadros derechos autoajustables sin scroll, Video 30/70 a altura completa con Carga+Gasolina, Ajustes 100% desplegables compactos, buscador GPS por Voz (🎤) + autocompletado en vivo y escaneo DTC Ford extendido (0101 + Modo 18 para P1000)."
+  "notes": "Monitor Virtual del vehículo en tiempo real en la pestaña Salud (5 zonas interactivas con alertas en vivo), Watchdog de reconexión automática OBD-II si se pausa la señal al cambiar audio BT/Radio/Video, GPS recuerda tu última ubicación real + indicador de satélites, y sección Videos más limpia."
 }
